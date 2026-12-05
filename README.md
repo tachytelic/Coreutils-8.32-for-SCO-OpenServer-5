@@ -35,8 +35,8 @@ $ gsort -V           # version sort: 1.2 1.10 1.20 (not 1.10 1.2 1.20)
 The release tarball is ~3.5 MB. Fetch and extract on the SCO box:
 
 ```sh
-# On the SCO box (assumes curl-with-TLS is on PATH — see curl-sco):
-curl -LO https://github.com/tachytelic/Coreutils-8.32-for-SCO-OpenServer-5/releases/download/v1.0.0/coreutils-8.32-sco.tar.gz
+# On the SCO box (needs curl 7.88.1 installed — see curl-sco):
+/usr/local/bin/curl -LO https://github.com/tachytelic/Coreutils-8.32-for-SCO-OpenServer-5/releases/download/v1.0.0/coreutils-8.32-sco.tar.gz
 gtar xzf coreutils-8.32-sco.tar.gz
 mv install /usr/local/coreutils-8.32
 ```
@@ -183,7 +183,7 @@ license — see [LICENSE](LICENSE).
 
 - [curl-7.88.1 for SCO](https://github.com/tachytelic/curl-7.88.1-for-SCO-OpenServer-5)
   — the natural first install on a fresh SCO box.
-- [GNU bash 3.2.57 for SCO](https://github.com/tachytelic/Bash-3.2.57-for-SCO-OpenServer-5),
+- [GNU bash 5.2 for SCO](https://github.com/tachytelic/Bash-5.2-for-SCO-OpenServer-5),
   [GNU tar 1.34 for SCO](https://github.com/tachytelic/Tar-1.34-for-SCO-OpenServer-5),
   [GNU nano 2.9.8 for SCO](https://github.com/tachytelic/Nano-2.9.8-for-SCO-OpenServer-5)
   — sibling builds.
